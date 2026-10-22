@@ -15,6 +15,8 @@ Version 1.2 has 48 tasks: 12 in each engineering category.
 
 The tasks are compact adaptations of real bug reports, open-source boards, official KiCad QA material, and published breakout use cases. Provenance is recorded in each task's `SOURCE.md` and summarized in [docs/TASK_SOURCES.md](docs/TASK_SOURCES.md).
 
+External collaborators can use the [collection task hand-off](docs/collection/README.md) for task-by-task requirements and deliverables in each category.
+
 The evaluation contract and its limits are documented in [docs/VALIDATION_MODEL.md](docs/VALIDATION_MODEL.md). Contributions must follow [CONTRIBUTING.md](CONTRIBUTING.md), including the known-good and mutant release gates.
 
 ## What is verified
